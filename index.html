@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Div Assignment</title>
+    <style>
+      header {
+        border: 2px solid black;
+        height: 100px;
+        background-color: greenyellow;
+        margin-bottom: 6px;
+        flex-wrap: wrap;
+      }
+      main {
+        display: flex;
+      }
+      aside {
+        border: 2px solid black;
+        width: 250px;
+        height: 300px;
+        background-color: greenyellow;
+        margin-bottom: 6px;
+        flex-wrap: wrap;
+      }
+      .single {
+        border: 2px solid black;
+        height: 145px;
+        width: 1150px;
+        background-color: greenyellow;
+        margin-bottom: 6px;
+        margin-left: 6px;
+        flex-wrap: wrap;
+      }
+      .second {
+        display: flex;
+      }
+      .child {
+        border: 2px solid black;
+        height: 145px;
+        width: 570px;
+        background-color: greenyellow;
+        margin-bottom: 6px;
+        margin-left: 6px;
+        flex-wrap: wrap;
+      }
+      footer {
+        border: 2px solid black;
+        height: 100px;
+        background-color: greenyellow;
+        flex-wrap: wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <header><center><h1>Header</h1></center></header>
+    <main>
+      <aside><center><h1>Side Bar</h1></center></aside>
+      <div class="main-header">
+        <section class="single"><center><h1>Content 1</h1></center></section>
+        <section class="second"> 
+          <section class="child"><center><h1>Content 2</h1></center></section>
+          <section class="child"><center><h1>Content 3</h1></center></section>
+        </section>
+      </div>
+    </main>
+      <footer><center><h1>Footer</h1></center></footer>
+  </body>
+</html>

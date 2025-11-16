@@ -1,0 +1,45 @@
+header {
+  border: 2px solid black;
+  height: 100px;
+  background-color: greenyellow;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+main {
+  display: flex;
+}
+aside {
+  border: 2px solid black;
+  width: 250px;
+  height: 300px;
+  background-color: greenyellow;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+.single {
+  border: 2px solid black;
+  height: 145px;
+  width: 1150px;
+  background-color: greenyellow;
+  margin-bottom: 6px;
+  margin-left: 6px;
+  flex-wrap: wrap;
+}
+.second {
+  display: flex;
+}
+.child {
+  border: 2px solid black;
+  height: 145px;
+  width: 570px;
+  background-color: greenyellow;
+  margin-bottom: 6px;
+  margin-left: 6px;
+  flex-wrap: wrap;
+}
+footer {
+  border: 2px solid black;
+  height: 100px;
+  background-color: greenyellow;
+  flex-wrap: wrap;
+}
